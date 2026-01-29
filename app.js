@@ -2,7 +2,7 @@ const yesbtn = document.getElementById("yesbtn")
 const nobtn = document.getElementById("nobtn")
 
 yesbtn.addEventListener("click", () => {
-alert("thank you i will definetly be your valentine")
+alert("thank youuuuu i will definetly be your valentine❤️❤️❤️❤️❤️❤️❤️")
 })
 
 nobtn.addEventListener("mouseover", ()=>{
@@ -12,5 +12,6 @@ nobtn.addEventListener("mouseover", ()=>{
      nobtn.style.position= "absolute";
      nobtn.style.top = `${top}%`
      nobtn.style.left = `${left}%`
+
 
 })
